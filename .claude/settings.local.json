@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(/C:\\Users\\Public\\Documents\\myproject\\smec/**)",
+      "Read(/C:\\Users\\Public\\Documents\\myproject\\smec/**)",
+      "Read(/C:\\Users\\Public\\Documents\\myproject\\smec/**)",
+      "Read(/C:\\Users\\Public\\Documents\\myproject\\smec/**)",
+      "Read(/C:\\Users\\Public\\Documents\\myproject\\smec/**)",
+      "Read(/C:\\Users\\Public\\Documents\\myproject\\smec\\app/**)",
+      "Bash(npm install:*)",
+      "Bash(npx shadcn:*)",
+      "Bash(npm run build:*)",
+      "Bash(npm run dev:*)",
+      "Read(/C:\\Users\\Public\\Documents\\myproject\\smec\\app/**)",
+      "Read(/C:\\Users\\Public\\Documents\\myproject\\smec\\app/**)",
+      "Read(/C:\\Users\\Public\\Documents\\myproject\\smec\\components\\layout/**)",
+      "Read(/C:\\Users\\Public\\Documents\\myproject\\smec\\app/**)",
+      "Read(/C:\\Users\\Public\\Documents\\myproject\\smec\\components\\layout/**)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
